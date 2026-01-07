@@ -8,7 +8,9 @@ import PlansPaywall from "../components/PlansPaywall";
 import SubManagerFull from "./SubManagerFull";
 
 type Plan = "none" | "basic" | "pro" | "elite";
-type PlanStatus = { ok: true; plan: Plan; active: boolean } | { ok: false; error?: string };
+type PlanStatus =
+  | { ok: true; plan: Plan; active: boolean }
+  | { ok: false; error?: string };
 
 export default function SubskrypcjaPage() {
   const sp = useSearchParams();
@@ -47,7 +49,8 @@ export default function SubskrypcjaPage() {
   const hasAccess = !!(status && status.ok && status.active);
 
   // ✅ KLUCZ: realny plan dostępowy
-  const activePlan: Plan = status && status.ok && status.active ? status.plan : "none";
+  const activePlan: Plan =
+    status && status.ok && status.active ? status.plan : "none";
 
   return (
     <AppShell title="Subskrypcja" showTopbar={false} container={false}>
