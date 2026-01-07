@@ -1481,6 +1481,14 @@ export default function DashboardPage({ plan }: { plan?: Plan }) {
             </div>
           </div>
         </section>
+        {/* KALKULATOR KOSZTU / GODZINĘ */}
+        <div className="mt-6">
+          <UsageCostPanel
+            profileId={profileId}
+            defaultCurrency={currency === "ALL" ? "PLN" : currency}
+            subscriptions={items.filter((s) => s.subscribed && !s.archived)}
+          />
+        </div>
 
         {/* CONTROLS */}
         <section className="mt-6 rounded-2xl bg-white p-4 shadow-sm ring-1 ring-zinc-200">
