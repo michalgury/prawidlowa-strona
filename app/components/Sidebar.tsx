@@ -31,10 +31,10 @@ export default function Sidebar(props: { authenticated: boolean }) {
     () => [
       { label: "Start", href: "/", icon: IconHome, requiresAuth: false, section: "create" },
       { label: "Chat", href: "/chat", icon: IconChat, requiresAuth: true, section: "create" },
-
       { label: "Subskrypcja", href: "/subskrypcja", icon: IconSubscription, requiresAuth: true, section: "apps" },
       { label: "Kalendarz", href: "/kalendarz", icon: IconCalendar, requiresAuth: true, section: "apps" },
       { label: "Profil", href: "/profile", icon: IconUser, requiresAuth: true, section: "apps" },
+      { label: "Asystent AI", href: "/asystent-ai", icon: IconChat, requiresAuth: true, section: "apps" },
     ],
     []
   );
